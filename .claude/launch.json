@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "oliver-roofing",
+      "runtimeExecutable": "sh",
+      "runtimeArgs": ["-c", "npm run dev -- --port 3479"],
+      "port": 3479
+    }
+  ]
+}
